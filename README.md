@@ -239,14 +239,7 @@ Use the same start command above and set the same environment variables. Both pl
 
 - **Public GitHub repository (portfolio):** https://github.com/rorensdeyb/AI_WebScraper
 - **Deployment repository (Railway):** https://github.com/rencetolentino10302004-ai/task001
-- **Live demo:** `PENDING — add your deployed URL here (e.g. https://task001.up.railway.app)`
-
-> After deploying, replace the line above with your real live link, then commit and push the change:
-> ```powershell
-> git add README.md
-> git commit -m "Add live demo link"
-> git push
-> ```
+- **Live demo:** https://task001-aiwebscraper.up.railway.app/
 
 ---
 
