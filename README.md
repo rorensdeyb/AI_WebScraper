@@ -237,8 +237,7 @@ Use the same start command above and set the same environment variables. Both pl
 
 ## Submission details
 
-- **Public GitHub repository (portfolio):** https://github.com/rorensdeyb/AI_WebScraper
-- **Deployment repository (Railway):** https://github.com/rencetolentino10302004-ai/task001
+- **Public GitHub repository:** https://github.com/rorensdeyb/AI_WebScraper
 - **Live demo:** https://task001-aiwebscraper.up.railway.app/
 
 ---
